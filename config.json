@@ -1,0 +1,22 @@
+{
+  "processing": {
+    "max_documents": 1000,
+    "batch_size": 50,
+    "timeout_seconds": 300
+  },
+  "output": {
+    "format": "json",
+    "compression": false,
+    "include_metadata": true
+  },
+  "storage": {
+    "enable_caching": true,
+    "cache_directory": "./cache",
+    "max_cache_size_mb": 100
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "processing.log",
+    "max_file_size_mb": 10
+  }
+}
